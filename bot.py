@@ -76,8 +76,6 @@ OWNER_ID: int = int((os.getenv("OWNER_ID", "0") or "8712938014").strip())
 API_ID: int = int((os.getenv("API_ID", "0") or "36734674").strip())
 API_HASH: str = os.getenv("API_HASH", "818df1a4215ea58c4f9ffd91329348d2").strip()
 STRING_SESSION: str = os.getenv("STRING_SESSION", "1BVtsOMEBuwbSE2aCTVDPu1FJZ4d96I_A2_qXuJLgajSDWOsy2M5QPjTvIrKHv9WickAFOjyxB37pXz6OYtMa8dDkQxUB_sSUgGshz4I6HLEKp0kpCkHchQG63DL2CRnHDmc22pO3JGE-GJ_ytRu_TjFG4QdoLHn4RgBlpiZmglCPdmP5s6SCR56ocV6DPBWQ7Aw5mhRqDM9zZQkx2LxnyG0zMZQCQUKYAqQM0Pj6ZHLMp9z_W1_FDRICyEW-a4PU7u3hNRPk9ygsfVhxL8w2_jyPc3yhGvwQfu9u-L7vzolxq9OWJKVtSa0FUm7Rzh6gvskkJ_eHfIxn5iOkTHTxTJN3dK3GJ28=").strip()
-
-
 DB_PATH: str = "wizard_mega_bot.db"
 
 BRAND: str = "ʙʏ- ᴡɪᴢᴀʀᴅ"
