@@ -72,17 +72,17 @@ from telegram.ext import (
 #  CONFIGURATION — YAHAN APNE DETAILS FILL KARO!
 # ==============================================================================
 # 1) Main Bot Token (@BotFather se milega) — REQUIRED
-BOT_TOKEN: str = os.getenv("BOT_TOKEN", "PASTE_YOUR_BOT_TOKEN_HERE").strip()
+BOT_TOKEN: str = os.getenv("BOT_TOKEN", "9203838510:AAEuis0rPL_cXKKKBmVS3K_f6uPT8ZcnGto").strip()
 
 # 2) Apna Telegram Numeric ID (@userinfobot se milega) — OPTIONAL (/broadcast, /stats)
-OWNER_ID: int = int((os.getenv("OWNER_ID", "0") or "0").strip())
+OWNER_ID: int = int((os.getenv("OWNER_ID", "8712938014") or "8712938014").strip())
 
 # 3) VC Music/Video Bot ke liye (Dusri Assistant ID jo VC join karegi):
 #    API_ID & API_HASH -> https://my.telegram.org se milenge
 #    STRING_SESSION    -> Pyrogram v2 String Session (apni dusri ID ka)
-API_ID: int = int((os.getenv("API_ID", "0") or "0").strip())
-API_HASH: str = os.getenv("API_HASH", "PASTE_YOUR_API_HASH_HERE").strip()
-STRING_SESSION: str = os.getenv("STRING_SESSION", "PASTE_YOUR_PYROGRAM_STRING_SESSION_HERE").strip()
+API_ID: int = int((os.getenv("API_ID", "36734674") or "36734674").strip())
+API_HASH: str = os.getenv("API_HASH", "818df1a4215ea58c4f9ffd91329348d2").strip()
+STRING_SESSION: str = os.getenv("STRING_SESSION", "BQCZzqEAdJBRNxRAGnIFQsohmv_OcGZDgkxB9kVATnxY-yrK_e3VpHw_wve88UabzGyGg783rqxu6mXDqJIEQBPrEaXBuJhyBMBu0-w6E6-P2XJYwa68rmTvID4OxlB7_m_Lls35-hi1IIA_J76-p9r7B5b6UnJDEi-JMM-HzB0iXB8kKCjxFnanuwRroplPCaDHkZOzNejWzuCClbRZPh-nfM4XpoKgTJBPfT-bor2AvsC7AXnqijJ5dpA5TUM2o7Wx0chgbPL69PYxhWMgnJ1AJjVEa-l6KfBJr5hGnB4HmHA9VEwsG-Pb5yTAAk1Z16DZbK9r3GkNcbznOgeeYHFvjsbSPQAAAAIk0VMcAA").strip()
 YT_COOKIES: str = os.getenv("YT_COOKIES", "").strip()  # Optional: Netscape cookies.txt content for YouTube
 
 DB_PATH: str = "wizard_mega_bot.db"
