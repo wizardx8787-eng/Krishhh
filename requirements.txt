@@ -4,7 +4,3 @@ tgcrypto
 py-tgcalls
 yt-dlp[default]
 pillow
-pypdf
-gTTS
-qrcode
-deep-translator
