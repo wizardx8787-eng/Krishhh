@@ -72,18 +72,43 @@ from telegram.ext import (
 #  CONFIGURATION — YAHAN APNE DETAILS FILL KARO!
 # ==============================================================================
 # 1) Main Bot Token (@BotFather se milega) — REQUIRED
-BOT_TOKEN: str = os.getenv("BOT_TOKEN", "PASTE_YOUR_BOT_TOKEN_HERE").strip()
+BOT_TOKEN: str = os.getenv("BOT_TOKEN", "9203838510:AAEuis0rPL_cXKKKBmVS3K_f6uPT8ZcnGto").strip()
 
 # 2) Apna Telegram Numeric ID (@userinfobot se milega) — OPTIONAL (/broadcast, /stats)
-OWNER_ID: int = int((os.getenv("OWNER_ID", "0") or "0").strip())
+OWNER_ID: int = int((os.getenv("OWNER_ID", "8712938014") or "8712938014").strip())
 
 # 3) VC Music/Video Bot ke liye (Dusri Assistant ID jo VC join karegi):
 #    API_ID & API_HASH -> https://my.telegram.org se milenge
 #    STRING_SESSION    -> Pyrogram v2 String Session (apni dusri ID ka)
-API_ID: int = int((os.getenv("API_ID", "0") or "0").strip())
-API_HASH: str = os.getenv("API_HASH", "PASTE_YOUR_API_HASH_HERE").strip()
-STRING_SESSION: str = os.getenv("STRING_SESSION", "PASTE_YOUR_PYROGRAM_STRING_SESSION_HERE").strip()
-YT_COOKIES: str = os.getenv("YT_COOKIES", "").strip()  # Optional: Netscape cookies.txt content for YouTube
+API_ID: int = int((os.getenv("API_ID", "36734674") or "36734674").strip())
+API_HASH: str = os.getenv("API_HASH", "818df1a4215ea58c4f9ffd91329348d2").strip()
+STRING_SESSION: str = os.getenv("STRING_SESSION", "BQCZzqEAdJBRNxRAGnIFQsohmv_OcGZDgkxB9kVATnxY-yrK_e3VpHw_wve88UabzGyGg783rqxu6mXDqJIEQBPrEaXBuJhyBMBu0-w6E6-P2XJYwa68rmTvID4OxlB7_m_Lls35-hi1IIA_J76-p9r7B5b6UnJDEi-JMM-HzB0iXB8kKCjxFnanuwRroplPCaDHkZOzNejWzuCClbRZPh-nfM4XpoKgTJBPfT-bor2AvsC7AXnqijJ5dpA5TUM2o7Wx0chgbPL69PYxhWMgnJ1AJjVEa-l6KfBJr5hGnB4HmHA9VEwsG-Pb5yTAAk1Z16DZbK9r3GkNcbznOgeeYHFvjsbSPQAAAAIk0VMcAA").strip()
+YT_COOKIES: str = os.getenv("YT_COOKIES", "# Netscape HTTP Cookie File
+# https://curl.haxx.se/rfc/cookie_spec.html
+# This is a generated file! Do not edit.
+
+.youtube.com	TRUE	/	TRUE	1797299676	GPS	1
+.youtube.com	TRUE	/	TRUE	1831858637	PREF	f6=40000000&tz=Asia.Calcutta&f7=100
+.youtube.com	TRUE	/	FALSE	1831858553	HSID	AtWb5Ghug5mRtffq9
+.youtube.com	TRUE	/	TRUE	1831858553	SSID	AN_Xsj5J81Atq3Lsq
+.youtube.com	TRUE	/	FALSE	1831858553	APISID	-HczRyNVu6foay1F/AuS5g0RtCpIKVhqzT
+.youtube.com	TRUE	/	TRUE	1831858553	SAPISID	lNe8vYoHJAzyVrfH/A4BVunprDw3F_f3rP
+.youtube.com	TRUE	/	TRUE	1831858553	__Secure-1PAPISID	lNe8vYoHJAzyVrfH/A4BVunprDw3F_f3rP
+.youtube.com	TRUE	/	TRUE	1831858553	__Secure-3PAPISID	lNe8vYoHJAzyVrfH/A4BVunprDw3F_f3rP
+.youtube.com	TRUE	/	FALSE	1831858553	SID	g.a000Fwlu4YmXZu1fJmr_fi1UXjOqgV82JhRBAgBKZwcYsMyZZMHC_UBV-ewtIY4kQQ6B_srhGQACgYKATESARQSFQHGX2Mifh1y-XHSwdkHYu8rKOBQzRoVAUF8yKogLgE1SESm6r8vt2wmR0h40076
+.youtube.com	TRUE	/	TRUE	1831858553	__Secure-1PSID	g.a000Fwlu4YmXZu1fJmr_fi1UXjOqgV82JhRBAgBKZwcYsMyZZMHCfRaPVyG8HJIIjLjSekYG1gACgYKAbQSARQSFQHGX2Mi200YelgW5YQUEItqtfy7nBoVAUF8yKqU39moxSagCXUe4FmX2W0g0076
+.youtube.com	TRUE	/	TRUE	1831858553	__Secure-3PSID	g.a000Fwlu4YmXZu1fJmr_fi1UXjOqgV82JhRBAgBKZwcYsMyZZMHCkzGlVw9hST96dGMvhejPjwACgYKAWYSARQSFQHGX2Mi0Y1fEPECOPfDFczI2TMZQxoVAUF8yKosTr1OAtjePeyuTAA-YfQA0076
+.youtube.com	TRUE	/	TRUE	1828834553	__Secure-1PSIDTS	sidts-CjQBHe78gUHqjPEdc2VEvM3AiCIXeFWMNsKbR-zCkNeeSSe1qDZB2Z3gjqdRU9N2b02n8iUxEAA
+.youtube.com	TRUE	/	TRUE	1828834553	__Secure-3PSIDTS	sidts-CjQBHe78gUHqjPEdc2VEvM3AiCIXeFWMNsKbR-zCkNeeSSe1qDZB2Z3gjqdRU9N2b02n8iUxEAA
+.youtube.com	TRUE	/	TRUE	1831858554	LOGIN_INFO	AOBL9VMwRQIhAL5TLZFhIk375io2rwrJLKpbHq1kkWdsPPux4oIwxJJGAiBzsjklmwR5h67RbGK-rmxwjMAPsvWIjlXJSEX32Ejgzw:QUM4OGxNYVhXUWRiWkpaNmR6M2gtMkZHQU5ZakpROWJuSTlNeEE5TmdRdVY4Q3U0OWRUMXkwUTFHZEZ0OGtWSVZrOW5hTnc2NGt3QzN6cFk2TjZTWEstbm92b2VPTE9tZ0dZZks4cnNUNnlueFBscVBVOHRLejYwalBDUzB6YU1nOW04bVc5LWtPbUtvZE9Cb2xrdG50WEtoVUxfdklCVXNR
+.youtube.com	TRUE	/	FALSE	1828834639	SIDCC	APD_SKEesDyeWCGeve6s8vjuYxfizBq32Bbmd4Z5e7_aJ1zjK7I2sjLKzkGDUMeH9DLb7MMZpw
+.youtube.com	TRUE	/	TRUE	1828834639	__Secure-1PSIDCC	APD_SKECzTSUKjEVgTTQ7IhMkxyJDBgutzEaCgahcakalwskOM18xbc3cFn_Kg_8y3P_v4da9g
+.youtube.com	TRUE	/	TRUE	1828834639	__Secure-3PSIDCC	APD_SKHsyZ0urW6DjyelGOR_YYRqr1169leQnjMCb1iy5y5Ki0gvtA4W58PMHSCJRhLbbehm
+.youtube.com	TRUE	/	TRUE	1812849875	__Secure-YNID	CtsBCAUSjQEBrdpOCe0uKiNKUO6TpjloXPIU8XD5I0td3_oy9c95Rf8JqXh4nUt5rHy1u_EBOc5idJ3h6FfDiyYf_j8ruhXY8yCdwYDdOu0gjGN-gD_4ZHJUsVc3dc8sq8RODql6pYQlXobflscwu_EU6YhI6-cp8yxhexYVJSBSYvJBvlnoIWHuhJ2c8YCmJSBMxAkoBTJFAc8fMOq14OpLuNFHMKw9Fvh9KfHc4_tm98QdUduij6QqSrYGk29OC6Xih_d8E5kD0qhSA01iUzMIUUM222Xgg7XRxSoI
+.youtube.com	TRUE	/	TRUE	1812850632	VISITOR_INFO1_LIVE	37fRCr4FFD4
+.youtube.com	TRUE	/	TRUE	1812850632	VISITOR_PRIVACY_METADATA	CgJJThIEGgAgWg%3D%3D
+.youtube.com	TRUE	/	TRUE	1812849879	__Secure-ROLLOUT_TOKEN	CKrn5oWfkf3gLxDg7curoNSYAxi8uaGtoNSYAw%3D%3D
+.youtube.com	TRUE	/	TRUE	0	YSC	zynxOaPwlfs").strip()  # Optional: Netscape cookies.txt content for YouTube
 
 DB_PATH: str = "wizard_mega_bot.db"
 
