@@ -48,11 +48,11 @@ from telegram.ext import (
 # ==============================================================================
 #  CONFIGURATION — RAILWAY VARIABLES / DIRECT CONFIG
 # ==============================================================================
-BOT_TOKEN: str = os.getenv("BOT_TOKEN", "").strip()
-OWNER_ID: int = int((os.getenv("OWNER_ID", "0") or "0").strip())
-API_ID: int = int((os.getenv("API_ID", "0") or "0").strip())
-API_HASH: str = os.getenv("API_HASH", "").strip()
-STRING_SESSION: str = os.getenv("STRING_SESSION", "").strip()
+BOT_TOKEN: str = os.getenv("BOT_TOKEN", "9266195272:AAFIZCPO342BHoNGd_WtGG-224PDqhRHVck").strip()
+OWNER_ID: int = int((os.getenv("OWNER_ID", "8712938014") or "8712938014").strip())
+API_ID: int = int((os.getenv("API_ID", "36734674") or "36734674").strip())
+API_HASH: str = os.getenv("API_HASH", "818df1a4215ea58c4f9ffd91329348d2").strip()
+STRING_SESSION: str = os.getenv("STRING_SESSION", "BQCZzqEAdJBRNxRAGnIFQsohmv_OcGZDgkxB9kVATnxY-yrK_e3VpHw_wve88UabzGyGg783rqxu6mXDqJIEQBPrEaXBuJhyBMBu0-w6E6-P2XJYwa68rmTvID4OxlB7_m_Lls35-hi1IIA_J76-p9r7B5b6UnJDEi-JMM-HzB0iXB8kKCjxFnanuwRroplPCaDHkZOzNejWzuCClbRZPh-nfM4XpoKgTJBPfT-bor2AvsC7AXnqijJ5dpA5TUM2o7Wx0chgbPL69PYxhWMgnJ1AJjVEa-l6KfBJr5hGnB4HmHA9VEwsG-Pb5yTAAk1Z16DZbK9r3GkNcbznOgeeYHFvjsbSPQAAAAIk0VMcAA").strip()
 YT_COOKIES: str = os.getenv("YT_COOKIES", "").strip()
 
 BOT_NAME: str = "𝁤❛.ϻ 𝛐 ϻ 𝛐   ✘   ϻ֟፝ 𝛖 𝐬 𝛊 𝐜   𝛃 𝛐 𝛕💗𓂃•"
