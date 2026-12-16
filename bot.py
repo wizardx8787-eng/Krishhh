@@ -57,7 +57,7 @@ API_HASH: str = os.getenv("API_HASH", "818df1a4215ea58c4f9ffd91329348d2").strip(
 STRING_SESSION: str = os.getenv("STRING_SESSION", "BQCZzqEAdJBRNxRAGnIFQsohmv_OcGZDgkxB9kVATnxY-yrK_e3VpHw_wve88UabzGyGg783rqxu6mXDqJIEQBPrEaXBuJhyBMBu0-w6E6-P2XJYwa68rmTvID4OxlB7_m_Lls35-hi1IIA_J76-p9r7B5b6UnJDEi-JMM-HzB0iXB8kKCjxFnanuwRroplPCaDHkZOzNejWzuCClbRZPh-nfM4XpoKgTJBPfT-bor2AvsC7AXnqijJ5dpA5TUM2o7Wx0chgbPL69PYxhWMgnJ1AJjVEa-l6KfBJr5hGnB4HmHA9VEwsG-Pb5yTAAk1Z16DZbK9r3GkNcbznOgeeYHFvjsbSPQAAAAIk0VMcAA").strip()
 YT_COOKIES: str = os.getenv("YT_COOKIES", "").strip()
 
-BOT_NAME: str = "𝙁𝘼𝙇𝙇𝙀𝙉 ✘ 𝙈𝙐𝙎𝙄𝘾 𝘽𝙊𝙏"
+BOT_NAME: str = "𝙁𝙍𝙊𝙕𝙀𝙉 ✘ 𝙈𝙐𝙎𝙄𝘾 𝘽𝙊𝙏"
 DEV_NAME: str = "꧊༨ l᱂ 𐏑 𝛅 𐏑⃪⃪⃪⃪⃪⃪𐏑 𐏑⃪⃪⃪⃪⃪⃪𐏑"
 BRAND: str = f"ʙʏ- {DEV_NAME}"
 SKIP_VOTES_REQUIRED: int = 5
@@ -2061,7 +2061,7 @@ async def on_vc_service_msg(update: Update, context: ContextTypes.DEFAULT_TYPE) 
 #  STARTUP & SHUTDOWN
 # ==============================================================================
 BOT_COMMANDS = [
-    BotCommand("start", "✨ Open Fallen Music Bot"),
+    BotCommand("start", "✨ Open Frozen Music Bot"),
     BotCommand("play", "🎧 Play MP3 Song or YT Link"),
     BotCommand("pause", "⏸ Pause Stream"),
     BotCommand("resume", "▶ Resume Stream"),
